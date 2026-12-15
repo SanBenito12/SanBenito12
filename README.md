@@ -1,171 +1,58 @@
-<p align="center">
-  <img src="https://i.pinimg.com/originals/08/77/99/0877995afb8fc5520745ecd85f0e14a8.gif" height="200"/>
-</p>
-<br>
+<h1 align="center">Hola, soy Salvador Castillo 👋</h1>
+<h3 align="center">Desarrollador Full Stack · México 🇲🇽</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Role-Dev%20Multiplataforma-blue" />
-  <img src="https://img.shields.io/badge/Focus-Flutter%20%7C%20Laravel%20%7C%20AI-brightgreen" />
-  <img src="https://img.shields.io/badge/Lives-México-success" />
-  <img src="https://img.shields.io/badge/Languages-Español%20%7C%20Inglés-brightgreen" />
-</p>
-
-<hr>
-
-<h1 align="center">Hola <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px">, soy Salvador Castillo</h1>
-<h3 align="center">Desarrollador de Software Multiplataforma</h3>
-
-<p align="center">
-  <a href="https://github.com/SanBenito12" target="blank"><img src="https://img.icons8.com/ios-glyphs/30/github.png" alt="github" /></a>
+  Construyo de punta a punta: backend, web, móvil y escritorio.<br>
+  Hoy hago herramientas para desarrolladores: análisis de arquitectura para React Native y pruebas E2E en español para móvil.
 </p>
 
 <p align="center">
-  <em>
-    Estudiante de último año en <b>Desarrollo de Software Multiplataforma</b>, apasionado por el <b>desarrollo móvil con Flutter</b> 📱, backend con Laravel ⚙️ y proyectos con APIs deportivas en tiempo real. Siempre buscando mejorar y automatizar procesos reales con código. 
-  </em>
-  <br><br>
-  <img src="https://media.giphy.com/media/gH3LO09IOiZIqePwv9/giphy.gif" width="50" /> <b><i>“Nunca pares de aprender, incluso cuando duermes.”</i></b> <img src="https://media.giphy.com/media/qjqUcgIyRjsl2/giphy.gif" width="50" />
+  <img src="https://img.shields.io/badge/Español-nativo-2ea44f" alt="Español nativo" />
+  <img src="https://img.shields.io/badge/English-✓-blue" alt="English" />
+  <img src="https://img.shields.io/badge/Abierto%20a-colaborar-orange" alt="Abierto a colaborar" />
 </p>
 
-<br>
+---
 
-<img align="right" width="200" height="200" src="https://media.giphy.com/media/TEnXkcsHrP4YedChhA/giphy.gif" />
+### 🚀 Proyectos destacados
+
+| Proyecto | Qué hace | Stack |
+| :-- | :-- | :-- |
+| 🔬 **[Autopsia](https://github.com/SanBenito12/Autopsia)** | Frena nuevas violaciones de arquitectura en apps React Native / TypeScript sin obligarte a arreglar toda la deuda heredada: línea base, checks en CI y grafo de dependencias offline. CLI en npm y app de escritorio para macOS. [Demo interactiva](https://sanbenito12.github.io/Autopsia/report.html) | TypeScript |
+| 🧪 **[Clean Studio](https://github.com/SanBenito12/cleanstudio)** | Pruebas E2E para apps móviles en español, sin cuentas ni telemetría. Espejo del teléfono en vivo, reportes con video, detector de parpadeos y Claude como compañero de QA vía MCP. | Rust · Tauri v2 |
+| ⚾ **[EpicSports](https://github.com/SanBenito12/EpicSports)** | App Android con marcadores de MLB en vivo, calendario del día y notificaciones push. | Flutter · Firebase · Sportradar API |
+| 🎮 **[DompeGod](https://github.com/SanBenito12/DompeGod)** | Juego de arena con oleadas, armas y mejoras. | Godot 4 · GDScript |
 
 ### 🔍 Sobre mí
 
-✔ Pronombres: Él / TeamPlayer <br>
-✔ Actualmente desarrollando **EpicSports**, una app Flutter con marcadores MLB en vivo ⚾<br>
-✔ Aprendiendo sobre integración de **Firebase, Supabase y APIs deportivas**<br>
-✔ Abierto a colaborar en proyectos móviles, web o IA ⚙️<br>
-✔ Fun fact: *Prefiero programar de noche, el silencio me da focus.* 🌙
+- 🛠️ Me gusta construir herramientas que le ahorran trabajo a otros desarrolladores.
+- 🔒 Prefiero el software local y sin rastreo: sin cuentas, sin telemetría.
+- 🤝 Abierto a colaborar en proyectos móviles, web, juegos o IA.
+- 🌙 Fun fact: prefiero programar de noche; el silencio me da focus.
 
----
+### 💻 Tecnologías
 
-### 💻 Mis herramientas favoritas
-
-<p align="left">
-  <code><img height="50" src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg"></code>
-  <code><img height="50" src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg"></code>
-  <code><img height="50" src="https://www.vectorlogo.zone/logos/laravel/laravel-ar21.svg"></code>
-  <code><img height="50" src="https://www.vectorlogo.zone/logos/mysql/mysql-ar21.svg"></code>
-  <code><img height="50" src="https://www.vectorlogo.zone/logos/javascript/javascript-ar21.svg"></code>
-  <code><img height="50" src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg"></code>
-  <code><img height="50" src="https://www.vectorlogo.zone/logos/supabase/supabase-icon.svg"></code>
-  <code><img height="50" src="https://upload.wikimedia.org/wikipedia/commons/1/17/Google-flutter-logo.png"></code>
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,rust,tauri,react,nestjs,flutter,dart,kotlin,laravel,php,godot,firebase,supabase,mysql&perline=7" alt="TypeScript, Rust, Tauri, React, NestJS, Flutter, Dart, Kotlin, Laravel, PHP, Godot, Firebase, Supabase, MySQL" />
 </p>
-
----
 
 ### 📊 Estadísticas
 
-<p>
-<img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=SanBenito12&show_icons=true&locale=es&layout=compact&theme=radical" alt="languages" />
-<img align="right" src="https://github-readme-stats.vercel.app/api?username=SanBenito12&show_icons=true&locale=es&theme=radical" alt="stats" />
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SanBenito12&show_icons=true&locale=es&theme=radical&hide_border=true" alt="Estadísticas de GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=SanBenito12&layout=compact&locale=es&theme=radical&hide_border=true" alt="Lenguajes más usados" />
 </p>
 
-<br><br><br><br><br><br><br><br><br><br><br>
+### 🐍 Mis contribuciones
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SanBenito12/SanBenito12/output/github-snake-dark.svg" />
+  <img alt="Serpiente comiéndose mi gráfica de contribuciones" src="https://raw.githubusercontent.com/SanBenito12/SanBenito12/output/github-snake.svg" />
+</picture>
 
 ---
 
-### 🏆 GitHub Trofeos
-
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=SanBenito12&theme=tokyonight&no-bg=true" />
+  <i>“Nunca pares de aprender, incluso cuando duermes.”</i><br>
+  <code>while (!(succeed = try())) { aprende(); }</code>
 </p>
-
----
-
-<h4 align="center">
-
-```diff
-+@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @+
-@@       o o                                           @@
-@@       | |                                           @@
-@@      _L_L_                                          @@
-@@   ❮\/__-__\/❯ Programar no se trata de lo que sabes @@
-@@   ❮(|~o.o~|)❯  Se trata de lo que puedes descubrir  @@
-@@   ❮/ \`-'/ \❯                                       @@
-@@     _/`U'\_                                         @@
-@@    ( .   . )     .----------------------------.     @@
-@@   / /     \ \    | while( ! (succeed=try() ) ) |     @@
-@@   \ |  ,  | /    '----------------------------'     @@
-@@    \|=====|/                                        @@
-@@     |_.^._|                                         @@
-@@     | |"| |                                         @@
-@@     ( ) ( )   Las pruebas llevan al fallo           @@
-@@     |_| |_|   y el fallo lleva al entendimiento    @@
-@@ _.-' _j L_ '-._                                     @@
-@@(___.'     '.___)                                    @@
-+@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @+
-```
-
-</h4>  
-  
-![𝙶𝚒𝚝𝚑𝚞𝚋 𝙲𝚘𝚗𝚝𝚛𝚒𝚋𝚞𝚝𝚒𝚘𝚗 𝙶𝚛𝚊𝚙𝚑](https://github.com/GovindSingh9447/GovindSingh9447/blob/main/github-contribution-grid-snake.svg)
-
-<br/>
-
-
-
-
-
-#
-
-<summary>
-  <g-emoji class="g-emoji" alias="chart_with_upwards_trend" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/1f4c8.png">📈</g-emoji>
-  <strong>𝚆𝚊𝚔𝚊𝚃𝚒𝚖𝚎 𝚂𝚝𝚊𝚝𝚜 : </strong>
-</summary>
-
-
-<br>
-<br>
-
-<!--START_SECTION:waka-->
-
-![Code Time](http://img.shields.io/badge/Code%20Time-4%2C938%20hrs%2055%20mins-blue)
-
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-11.3%20million%20lines%20of%20code-blue)
-
-
-**🐱 Mis Datos en Github** 
-
-> 🏆 217 Contribuciones en el Año 2023
- > 
-> 📦 5.2 MB Usados en Almacenamiento de Github 
- > 
-> 💼 Disponible para contratar
- > 
-> 📜 6 Repositorios Públicos 
- > 
-> 🔑 23 Repositorios Privados  
- > 
-**Soy Nocturno 🦉** 
-
-```text
-🌞 Mañana     28 commits     ██░░░░░░░░░░░░░░░░░░░░░░░   9.22% 
-🌆 Día        59 commits    ██████░░░░░░░░░░░░░░░░░░░   27.16% 
-🌃 Tarde      85 commits    █████████░░░░░░░░░░░░░░░░   39.25% 
-🌙 Noche      45 commits    ██████░░░░░░░░░░░░░░░░░░░   24.38%
-```
-<!--END_SECTION:waka-->
-
-<br/>
-
-<p align="center">
-  <a href="https://archiveprogram.github.com/">
-    <img alt="𝙶𝚒𝚝𝚑𝚞𝚋 𝙰𝚛𝚌𝚝𝚒𝚌 𝚅𝚊𝚞𝚕𝚝 𝙲𝚘𝚗𝚝𝚛𝚒𝚋𝚞𝚝𝚘𝚛" src = "https://github.com/JayantGoel001/JayantGoel001/blob/master/GIF/arctic.gif" width="100px" height="100px">
-  </a>
-</p>
-
-
-<div align="center">
-
-
-</div>
-
-#
-
-![footer](https://github.com/GovindSingh9447/GovindSingh9447/blob/main/WEBP/footer.webp)
-
-
------
